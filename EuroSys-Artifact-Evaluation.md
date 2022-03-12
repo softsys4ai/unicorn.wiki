@@ -1,3 +1,6 @@
+EuroSys artifact evaluation:
+https://sysartifacts.github.io/eurosys2022/badges
+
 Review #86A
 ===========================================================================
 
