@@ -107,3 +107,35 @@ First, you have made the key source code, benchmarks, and instructions in this p
 Second, the main components in your artifacts are source code of Unicorn, benchmarks, some scripts and instructions. They are good enough for an experienced researcher or developer to follow. I can run the scripts to test the benchmarks in this paper successfully. Therefore, "Artifact Functional" should be awarded.
 
 Third, I can reproduce most results (the tables and figures) in this paper. The results are matched with the ones in the paper. Authors even provide a video to show how they reproduce the results, which is very helpful. Since the artifact meets with the requirement of "Results Reproduced" badge, I would like to award "Results Reproduced" badge to it.
+
+Review #86D
+===========================================================================
+
+Artifacts Available badge
+-------------------------
+3. Yes
+
+Artifacts Functional badge
+--------------------------
+3. Yes
+
+Results Reproduced badge
+------------------------
+3. Yes
+
+Summary of the artifact
+-----------------------
+This artifact along with the instructions give clear instructions on how Unicorn is able to debug faults in configurations on different systems. Key results included in the artifact are energy consumption faults used in the Xception machine learning model, as well as how Unicorn can be used to tune and optimize performance.
+
+Comments for authors
+--------------------
+Thanks so much for submitting this artifact! I genuinely enjoyed reading the paper and learning about this artifact. Thanks for taking the additional steps for making the online version work for us  too!
+
+Artifacts Available:
+The artifact is publicly available on Github, with a clearly-written README making it extremely convenient for external users. Therefore the AA badge should be awarded.
+
+Artifacts Functional:
+README contains clear instructions on how to get the artifact up and running, and provides the exact commands to run various benchmarks/experiments. Therefore the AF badge should be awarded.
+
+Results Reproduced:
+I was able to reproduce the results on Table 2, and in addition given the video that the authors provided, I think combined this meets the RR badge criterion.
