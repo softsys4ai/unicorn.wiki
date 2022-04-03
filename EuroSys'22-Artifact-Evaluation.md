@@ -1,5 +1,7 @@
 EuroSys artifact evaluation:
-https://sysartifacts.github.io/eurosys2022/badges
+https://sysartifacts.github.io/eurosys2022/results
+
+
 
 Dear authors,
 
