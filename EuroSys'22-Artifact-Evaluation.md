@@ -2,7 +2,6 @@ EuroSys artifact evaluation results:
 https://sysartifacts.github.io/eurosys2022/results
 
 
-
 Dear authors,
 
 The Seventeenth European Conference on Computer Systems (EuroSys'22) artifact evaluation committee is delighted to inform you that your submission #86 has been awarded the artifact available, functional and results reproduced badge.
