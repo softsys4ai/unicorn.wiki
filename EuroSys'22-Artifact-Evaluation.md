@@ -1,4 +1,4 @@
-EuroSys artifact evaluation:
+EuroSys artifact evaluation results:
 https://sysartifacts.github.io/eurosys2022/results
 
 
